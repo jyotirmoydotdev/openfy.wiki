@@ -77,10 +77,12 @@ The Product resource lets you update and create products in a merchant's store. 
 
 </details>
 
-| Properte | Type | Description |
-| - | - | - |
-|`handle` | `string`| A unique human-friendly string for the product. Automatically generated from the product's title. Used by the Liquid templating language to refer to objects. |
-|`id` | `uint`|An unsigned 64-bit integer that's used as a unique identifier for the product. Each id is unique across the Openfy system. No two products will have the same id, even if they're from different shops.
+- **`id`** - `integer | read-only` An unsigned 64-bit integer that's used as a unique identifier for the product. Each id is unique across the Openfy system. No two products will have the same id, even if they're from different.
+
+- `handle` - `string` A unique human-friendly string for the product. Automatically generated from the product's title. Used by the Liquid templating language to refer to objects.
+
+- **`created_at`** - `string | ISO 8601 | read-only` The date and time ([ISO 8601 format](https://en.wikipedia.org/wiki/ISO_8601)) when the product was created.
+
 
 ---
 

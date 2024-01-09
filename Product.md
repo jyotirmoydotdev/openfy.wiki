@@ -1,6 +1,16 @@
 The Product resource lets you update and create products in a merchant's store. You can use product variants with the Product resource to create or update different versions of the same product.
 
-# JSON - The Product resource
+## API Endpoints
+
+- [ JSON - The Product resource](#json---the-product-resource)
+- [ POST - Create a new product]()
+- [ GET  - Retrieve a list of products]()
+- [ GET  - Retrieve a single product]()
+- [ GET  - Retrieve a count of products]()
+- [ PUT  - Updates a product]()
+- [ DEL  - Delete a product]()
+
+## JSON - The Product resource
 
 <details>
 <summary><b> { } The Product resource</b></summary>

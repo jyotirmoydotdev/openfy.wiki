@@ -1,8 +1,8 @@
 The Product resource lets you update and create products in a merchant's store. You can use product variants with the Product resource to create or update different versions of the same product.
 
-# The Product resource
+# JSON - The Product resource
 
-### Properties
+**Properties**
 
 `handle - string`
 
@@ -16,3 +16,6 @@ An unsigned 64-bit integer that's used as a unique identifier for the product. E
 
 ---
 
+# GET - Retrieve a single product
+
+Retrieve a single product.

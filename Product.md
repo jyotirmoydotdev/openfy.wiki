@@ -10,7 +10,7 @@ The Product resource lets you update and create products in a merchant's store. 
 - [ PUT  - Updates a product]()
 - [ DEL  - Delete a product]()
 
-## JSON - The Product resource
+# JSON - The Product resource
 
 <details>
 <summary><b> { } The Product resource</b></summary>
@@ -96,7 +96,7 @@ The Product resource lets you update and create products in a merchant's store. 
 
 ---
 
-## GET - Retrieve a single product
+# GET - Retrieve a single product
 
 Retrieve a single product.
 

@@ -1,0 +1,1 @@
+The Product resource lets you update and create products in a merchant's store. You can use product variants with the Product resource to create or update different versions of the same product.

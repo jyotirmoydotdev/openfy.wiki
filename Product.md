@@ -2,7 +2,7 @@ The Product resource lets you update and create products in a merchant's store. 
 
 # The Product resource
 
-## Properties
+### Properties
 
 `handle - string`
 

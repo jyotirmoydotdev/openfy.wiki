@@ -15,9 +15,8 @@ The Product resource lets you update and create products in a merchant's store. 
 ><details>
 ><summary><b> { } The Product resource</b></summary>
 >
-> </b>
->
 >``` json
+>
 >{
 >  "body_html": "It's the small iPod with a big idea: Video.",
 >  "created_at": "2012-02-15T15:12:21-05:00",

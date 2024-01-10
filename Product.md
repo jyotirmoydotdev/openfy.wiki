@@ -13,7 +13,8 @@ The Product resource lets you update and create products in a merchant's store. 
 # JSON - The Product resource
 
 ><details>
-><summary><b> { } The Product resource</b></b></summary>
+><summary><b> { } The Product resource</b></summary>
+>
 >
 >``` json
 >{

@@ -92,15 +92,15 @@ The Product resource lets you update and create products in a merchant's store. 
 
 ---
 
-# POST Create a new product
+# POST - Create a new product
 
-## Create a new draft product
+## 1. Create a new draft product
 
-## Create a new product with multiple product variants
+## 2. Create a new product with multiple product variants
 
-## Create a new product with multiple product variants and multiple options
+## 3. Create a new product with multiple product variants and multiple options
 
-## Create a new product with the default product variant
+## 4. Create a new product with the default product variant
 
 ---
 
